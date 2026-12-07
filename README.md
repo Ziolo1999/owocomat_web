@@ -1,6 +1,6 @@
 # Strona firmowa producenta owoców
 
-Statyczna, responsywna strona prezentująca producenta truskawek i malin z regionu lubelskiego oraz sieć automatów chłodniczych. Projekt używa HTML, CSS i czystego JavaScriptu — bez frameworków i procesu budowania.
+Statyczna, responsywna strona prezentująca rodzinne uprawy Piotra Jakóbczyka oraz Owocomaty prowadzone przez Sylwię Jakóbczyk. Projekt używa HTML, CSS i czystego JavaScriptu — bez frameworków i procesu budowania.
 
 ## Uruchomienie
 
@@ -14,12 +14,12 @@ Następnie otwórz `http://localhost:8000`.
 
 ## Personalizacja
 
-- **Logo:** w `index.html` zamień tekstowy placeholder `.brand` na właściwy plik SVG lub PNG. Zasoby logo przechowuj w `assets/logo/`.
-- **Zdjęcia:** adresy tymczasowych zdjęć Unsplash są bezpośrednio przy odpowiednich elementach `<img>` oraz w dwóch tłach CSS w `css/style.css`. Wyszukaj `images.unsplash.com` i zamień adresy na własne, zoptymalizowane pliki z `assets/images/`. Zaktualizuj też teksty `alt`.
-- **Treści i dane kontaktowe:** edytuj sekcje w `index.html`. Wyszukaj komentarze `TODO`, nawiasy `[...]` oraz placeholdery `example.com`.
-- **Artykuł prasowy i media społecznościowe:** uzupełnij placeholdery publikacji i zastąp tymczasowe linki rzeczywistymi adresami. Nie publikuj adresów `#kontakt` jako docelowych profili.
+- **Logo:** w `index.html` zamień tekstowy wspólny znak `.brand-lockup` na oficjalne logo SVG lub PNG, jeśli zostanie dostarczone. Zasoby logo przechowuj w `assets/logo/`.
+- **Zdjęcia:** zdjęcia własnych tuneli i automatów znajdują się w `assets/images/`. Pozostałe tymczasowe zdjęcia Unsplash są bezpośrednio przy elementach `<img>` lub w tłach CSS. Zaktualizuj teksty `alt` przy wymianie zdjęć.
+- **Treści i dane kontaktowe:** dane kontaktowe w sekcji i stopce należą do firmy Ogrody Sylwia Jakóbczyk. Edytuj je w `index.html` w razie zmiany.
+- **Artykuł i materiały wideo:** sekcja mediów zawiera link do opublikowanego wywiadu na Jagodowe.pl. Filmy z Opola Lubelskiego można dodać po otrzymaniu plików i potwierdzeniu zgody na ich publikację.
 - **Kolory i typografia:** zmień zmienne na początku `css/style.css`. Fonty DM Sans i DM Serif Display są pobierane z Google Fonts; fonty systemowe stanowią fallback.
-- **Kontakt:** przyciski e-mail, telefon i WhatsApp używają placeholderów. Podmień adres w `mailto:`, numer w `tel:` i numer w adresie `https://wa.me/` na docelowe dane firmy przed publikacją. Link WhatsApp wymaga numeru w formacie międzynarodowym, samych cyfr, bez plusa i spacji.
+- **Kontakt:** przyciski e-mail, telefon i WhatsApp prowadzą do danych Sylwii Jakóbczyk. Link WhatsApp używa numeru w formacie międzynarodowym, bez plusa i spacji.
 
 ## Struktura
 
