@@ -51,12 +51,8 @@
     };
 
     const createGalleryCard = (file) => {
-      const card = document.createElement('a');
+      const card = document.createElement('figure');
       card.className = 'gallery-card is-visible';
-      card.href = file.webViewLink || `https://drive.google.com/file/d/${encodeURIComponent(file.id)}/view`;
-      card.target = '_blank';
-      card.rel = 'noopener noreferrer';
-      card.setAttribute('aria-label', `Otwórz zdjęcie: ${file.name}`);
 
       const image = document.createElement('img');
       image.src = `https://drive.google.com/thumbnail?id=${encodeURIComponent(file.id)}&sz=w1200`;
@@ -64,7 +60,7 @@
       image.loading = 'lazy';
       image.decoding = 'async';
 
-      const caption = document.createElement('span');
+      const caption = document.createElement('figcaption');
       caption.className = 'gallery-caption';
       caption.textContent = file.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ');
 
@@ -79,7 +75,7 @@
 
       const query = new URLSearchParams({
         q: `'${driveGalleryConfig.folderId}' in parents and mimeType contains 'image/' and trashed = false`,
-        fields: 'nextPageToken,files(id,name,mimeType,webViewLink)',
+        fields: 'nextPageToken,files(id,name,mimeType)',
         orderBy: 'name',
         pageSize: '100',
         key: driveGalleryConfig.apiKey,
@@ -104,7 +100,7 @@
         galleryMoreButton.hidden = !nextGalleryPageToken;
       } catch (error) {
         console.error('Nie udało się wczytać galerii Google Drive.', error);
-        showGalleryMessage('Nie udało się wczytać zdjęć. Otwórz folder Google Drive, aby je zobaczyć.');
+        showGalleryMessage('Nie można teraz wczytać zdjęć. Spróbuj ponownie później.');
         galleryMoreButton.hidden = true;
       } finally {
         galleryGrid.setAttribute('aria-busy', 'false');

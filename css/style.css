@@ -124,7 +124,6 @@ h2 em { color: var(--berry); }
 .gallery-grid { columns: 4; column-gap: .85rem; }
 .gallery-card { position: relative; display: inline-block; width: 100%; margin: 0 0 .85rem; break-inside: avoid; overflow: hidden; color: var(--white); background: #d9d4c8; }
 .gallery-card img { position: static; width: 100%; height: auto; object-fit: contain; transition: transform .5s ease; }
-.gallery-card:hover img { transform: scale(1.04); }
 .gallery-caption { position: absolute; right: 0; bottom: 0; left: 0; overflow: hidden; padding: 2.5rem .85rem .75rem; background: linear-gradient(transparent, rgba(20,43,33,.78)); font-size: .73rem; text-overflow: ellipsis; white-space: nowrap; }
 .gallery-status { margin: 1.5rem 0 0; color: var(--muted); font-size: .85rem; }.gallery-status[hidden] { display: none; }
 .gallery-more { display: block; margin: 1.5rem auto 0; padding: .8rem 1.1rem; border: 1px solid var(--forest); color: var(--forest); background: transparent; cursor: pointer; font-size: .75rem; font-weight: 700; }.gallery-more:hover { color: var(--white); background: var(--forest); }.gallery-more[hidden] { display: none; }
